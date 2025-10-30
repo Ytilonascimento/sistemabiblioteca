@@ -1,0 +1,20 @@
+[
+    {
+        "tituloLivro": "Entendendo algoritmo",
+        "autor": "aditya Bhargava",
+        "anoPublicacao": 2017,
+        "qtdExemplares": 128
+    },
+    {
+        "tituloLivro": "Arquitetura limpa: o guia do artesão para estrutura e design de sofware",
+        "autor": "Kevlin Henry",
+        "anoPublicacao": 2019,
+        "qtdExemplares": 43
+    },
+    {
+        "tituloLivro": "Lógica de programação e Algoritmos com javascript",
+        "autor": "edécio Fernando Iepsen",
+        "anoPublicacao": 2019,
+        "qtdExemplares": 15
+    }
+]
